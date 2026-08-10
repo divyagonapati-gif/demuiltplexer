@@ -1,0 +1,1 @@
+iverilog -o demux src/demux.v tb/demux_tb.v
